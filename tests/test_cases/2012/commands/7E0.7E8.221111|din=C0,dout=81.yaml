@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221111|din=C0,dout=81
 test_cases:
 - expected_values:
+    JUKE_FUEL_T_7E0: 2
+  response: '7E80462111134'
+- expected_values:
     JUKE_FUEL_T_7E0: 11
   response: 7E8046211113D
 - expected_values:
