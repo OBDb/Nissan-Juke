@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221117|din=C0,dout=81
 test_cases:
 - expected_values:
-    JUKE_LOAD_1117: 7.84314
-  response: '7E80462111714'
+    JUKE_LOAD_1117: 6.66667
+  response: '7E80462111711'
 - expected_values:
-    JUKE_LOAD_1117: 77.64706
-  response: 7E804621117C6
+    JUKE_LOAD_1117: 79.21569
+  response: 7E804621117CA
