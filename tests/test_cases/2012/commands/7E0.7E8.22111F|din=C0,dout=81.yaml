@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22111F|din=C0,dout=81
 test_cases:
 - expected_values:
-    JUKE_VARIABLE_VLV_TIM_OIL_T: 2
-  response: 7E80462111F34
+    JUKE_VARIABLE_VLV_TIM_OIL_T: 0
+  response: 7E80462111F32
 - expected_values:
     JUKE_VARIABLE_VLV_TIM_OIL_T: 23
   response: 7E80462111F49

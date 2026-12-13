@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221106|din=C0,dout=81
+test_cases:
+- expected_values:
+    JUKE_IAT_1106: 3
+  response: '7E80462110635'
+- expected_values:
+    JUKE_IAT_1106: 15
+  response: '7E80462110641'
+- expected_values:
+    JUKE_IAT_1106: 33
+  response: '7E80462110653'
