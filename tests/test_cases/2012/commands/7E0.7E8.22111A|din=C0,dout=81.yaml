@@ -4,5 +4,5 @@ test_cases:
     JUKE_DOWNSTREAM_OXYGEN_SNS_V: 0
   response: 7E80462111A00
 - expected_values:
-    JUKE_DOWNSTREAM_OXYGEN_SNS_V: 0.92
-  response: 7E80462111A5C
+    JUKE_DOWNSTREAM_OXYGEN_SNS_V: 0.94
+  response: 7E80462111A5E
