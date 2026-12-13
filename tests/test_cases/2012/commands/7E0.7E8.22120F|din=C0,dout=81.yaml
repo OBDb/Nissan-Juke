@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22120F|din=C0,dout=81
+test_cases:
+- expected_values:
+    JUKE_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 0.64
+  response: 7E80562120F0080
+- expected_values:
+    JUKE_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 1.16
+  response: 7E80562120F00E8
+- expected_values:
+    JUKE_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 1.335
+  response: 7E80562120F010B
