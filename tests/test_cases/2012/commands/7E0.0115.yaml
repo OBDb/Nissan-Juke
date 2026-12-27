@@ -1,0 +1,14 @@
+command_id: 7E0.0115
+test_cases:
+- expected_values:
+    O2S12: 0.29
+  response: 7E80441153AFF
+- expected_values:
+    O2S12: 0.73
+  response: 7E804411592FF
+- expected_values:
+    O2S12: 0.77
+  response: 7E80441159AFF
+- expected_values:
+    O2S12: 0.78
+  response: 7E80441159CFF
