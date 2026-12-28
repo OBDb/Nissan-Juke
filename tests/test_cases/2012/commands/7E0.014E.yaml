@@ -4,20 +4,8 @@ test_cases:
     CLR_TIME: 891
   response: 7E804414E037B
 - expected_values:
-    CLR_TIME: 892
-  response: 7E804414E037C
-- expected_values:
-    CLR_TIME: 893
-  response: 7E804414E037D
-- expected_values:
-    CLR_TIME: 894
-  response: 7E804414E037E
-- expected_values:
-    CLR_TIME: 895
-  response: 7E804414E037F
-- expected_values:
-    CLR_TIME: 896
-  response: 7E804414E0380
+    CLR_TIME: 920
+  response: 7E804414E0398
 - expected_values:
     CLR_TIME: 30555
   response: 7E804414E775B

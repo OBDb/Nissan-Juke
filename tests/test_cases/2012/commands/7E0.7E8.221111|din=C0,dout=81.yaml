@@ -4,6 +4,9 @@ test_cases:
     JUKE_FUEL_T_7E0: 2
   response: '7E80462111134'
 - expected_values:
+    JUKE_FUEL_T_7E0: 6
+  response: '7E80462111138'
+- expected_values:
     JUKE_FUEL_T_7E0: 7
   response: '7E80462111139'
 - expected_values:
