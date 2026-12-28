@@ -4,29 +4,11 @@ test_cases:
     RUNTM: 32
   response: 7E804411F0020
 - expected_values:
-    RUNTM: 39
-  response: 7E804411F0027
+    RUNTM: 251
+  response: 7E804411F00FB
 - expected_values:
-    RUNTM: 69
-  response: 7E804411F0045
-- expected_values:
-    RUNTM: 108
-  response: 7E804411F006C
-- expected_values:
-    RUNTM: 141
-  response: 7E804411F008D
-- expected_values:
-    RUNTM: 248
-  response: 7E804411F00F8
-- expected_values:
-    RUNTM: 343
-  response: 7E804411F0157
-- expected_values:
-    RUNTM: 377
-  response: 7E804411F0179
-- expected_values:
-    RUNTM: 406
-  response: 7E804411F0196
+    RUNTM: 283
+  response: 7E804411F011B
 - expected_values:
     RUNTM: 1416
   response: 7E804411F0588

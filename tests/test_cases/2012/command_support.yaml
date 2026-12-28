@@ -112,6 +112,7 @@ supported_commands_by_ecu:
   - 7E0.7E8.221101|din=C0,dout=81:NI_ECT
   - 7E0.7E8.221102|din=C0,dout=81:JUKE_7E0_1102_RAW
   - 7E0.7E8.221102|din=C0,dout=81:NI_VSS
+  - 7E0.7E8.221103|din=C0,dout=81:JUKE_VPWR_ECM
   - 7E0.7E8.221103|din=C0,dout=81:NI_VPWR
   - 7E0.7E8.221104
   - 7E0.7E8.221105
@@ -156,6 +157,7 @@ supported_commands_by_ecu:
   - 7E0.7E8.221148|din=C0,dout=81:NI_STFT1_HIGH
   - 7E0.7E8.22114E|din=C0,dout=81:NI_AFRATB1S1
   - 7E0.7E8.221164|din=C0,dout=81:NI_EXHVTB1
+  - 7E0.7E8.221178
   - 7E0.7E8.221178|din=C0,dout=81:NI_FAN_DUTY
   - 7E0.7E8.22117B|din=C0,dout=81:NI_ALT_DUTY
   - 7E0.7E8.221201

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     APP_D: 45.88235
   response: '7E803414975'
+- expected_values:
+    APP_D: 46.66667
+  response: '7E803414977'

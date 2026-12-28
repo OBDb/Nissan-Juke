@@ -4,29 +4,11 @@ test_cases:
     CATEMP11: 0
   response: 7E804413C0190
 - expected_values:
-    CATEMP11: 8
-  response: 7E804413C01E0
-- expected_values:
-    CATEMP11: 16
-  response: 7E804413C0230
-- expected_values:
-    CATEMP11: 20
-  response: 7E804413C0258
-- expected_values:
-    CATEMP11: 76
-  response: 7E804413C0488
-- expected_values:
-    CATEMP11: 212
-  response: 7E804413C09D8
-- expected_values:
-    CATEMP11: 224
-  response: 7E804413C0A50
+    CATEMP11: 36
+  response: 7E804413C02F8
 - expected_values:
     CATEMP11: 268
   response: 7E804413C0C08
 - expected_values:
-    CATEMP11: 280
-  response: 7E804413C0C80
-- expected_values:
-    CATEMP11: 308
-  response: 7E804413C0D98
+    CATEMP11: 320
+  response: 7E804413C0E10
