@@ -4,6 +4,9 @@ test_cases:
     JUKE_F_RAT_ADJ: -4
   response: '7E80462112360'
 - expected_values:
+    JUKE_F_RAT_ADJ: -2
+  response: '7E80462112362'
+- expected_values:
     JUKE_F_RAT_ADJ: 3
   response: '7E80462112367'
 - expected_values:
