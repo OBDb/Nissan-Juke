@@ -4,5 +4,8 @@ test_cases:
     JUKE_CVT_DETER: 76038
   response: '7E906610300012906'
 - expected_values:
-    JUKE_CVT_DETER: 76272
-  response: 7E9066103000129F0
+    JUKE_CVT_DETER: 76287
+  response: 7E9066103000129FF
+- expected_values:
+    JUKE_CVT_DETER: 76288
+  response: 7E906610300012A00
