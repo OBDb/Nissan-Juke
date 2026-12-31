@@ -5,26 +5,26 @@ test_cases:
     O2S11_VOLT: 1.50562
   response: 7E80641245FFD302E
 - expected_values:
+    LAMBDA11_VOLT: 0.89059
+    O2S11_VOLT: 1.99097
+  response: 7E806412471FF3FB6
+- expected_values:
     LAMBDA11_VOLT: 0.90625
     O2S11_VOLT: 2.03589
   response: '7E806412474004126'
 - expected_values:
-    LAMBDA11_VOLT: 0.96204
+    LAMBDA11_VOLT: 0.95346
     O2S11_VOLT: 2.15601
-  response: 7E80641247B2444FE
+  response: 7E80641247A0B44FE
 - expected_values:
-    LAMBDA11_VOLT: 0.98434
-    O2S11_VOLT: 2.19104
-  response: 7E80641247DFF461D
+    LAMBDA11_VOLT: 1.9751
+    O2S11_VOLT: 2.90637
+  response: 7E8064124FCD05D01
 - expected_values:
     LAMBDA11_VOLT: 1.99
     O2S11_VOLT: 2.95142
   response: 7E8064124FFFF5E72
 - expected_values:
     LAMBDA11_VOLT: 1.99
-    O2S11_VOLT: 3.65674
-  response: 7E8064124FFFF7504
-- expected_values:
-    LAMBDA11_VOLT: 1.99
-    O2S11_VOLT: 3.76172
-  response: 7E8064124FFFF7860
+    O2S11_VOLT: 3.87183
+  response: 7E8064124FFFF7BE6
