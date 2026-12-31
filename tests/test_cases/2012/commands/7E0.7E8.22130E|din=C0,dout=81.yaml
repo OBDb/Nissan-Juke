@@ -1,0 +1,10 @@
+command_id: 7E0.7E8.22130E|din=C0,dout=81
+test_cases:
+- expected_values:
+    JUKE_CC_ON: 1
+    JUKE_CC_SET: 0
+  response: 7E80562130E0C7F
+- expected_values:
+    JUKE_CC_ON: 1
+    JUKE_CC_SET: 1
+  response: 7E80562130E2C7F
