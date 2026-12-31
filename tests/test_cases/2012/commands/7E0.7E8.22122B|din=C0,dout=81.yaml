@@ -4,17 +4,8 @@ test_cases:
     JUKE_CC_S: 0
   response: 7E80562122B0000
 - expected_values:
-    JUKE_CC_S: 109.29375
-  response: 7E80562122B0797
-- expected_values:
-    JUKE_CC_S: 122.56875
-  response: 7E80562122B0883
-- expected_values:
-    JUKE_CC_S: 123.75
-  response: 7E80562122B0898
-- expected_values:
-    JUKE_CC_S: 124.70625
-  response: 7E80562122B08A9
+    JUKE_CC_S: 86.175
+  response: 7E80562122B05FC
 - expected_values:
     JUKE_CC_S: 131.11875
   response: 7E80562122B091B
